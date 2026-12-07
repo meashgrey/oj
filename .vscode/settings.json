@@ -1,0 +1,66 @@
+{
+  // The dev shell provides every binary below; direnv loads it on open.
+  "editor.formatOnSave": true,
+  "editor.rulers": [100],
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+
+  // C++: clice does everything clangd and cpptools would. The extension ships
+  // its own server; set `clice.executable` to `clice` to use the dev shell's.
+  "clice.inactiveRegions.opacity": 0.4,
+  "[cpp]": {
+    "editor.defaultFormatter": "clice-io.clice"
+  },
+  "[c]": {
+    "editor.defaultFormatter": "clice-io.clice"
+  },
+
+  // Python: ruff formats and fixes, ty answers completion and types.
+  "ruff.importStrategy": "fromEnvironment",
+  "ruff.organizeImports": true,
+  "ruff.fixAll": true,
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.codeActionsOnSave": {
+      "source.fixAll.ruff": "explicit",
+      "source.organizeImports.ruff": "explicit"
+    }
+  },
+  "ty.importStrategy": "fromEnvironment",
+  "ty.diagnosticMode": "workspace",
+  "ty.inlayHints.variableTypes": true,
+
+  // TypeScript: bun runs it, biome formats it, tsgo reports types.
+  "js/ts.experimental.useTsgo": true,
+  "bun.runtime": "bun",
+  "[typescript]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  },
+
+  // Nix and TOML.
+  "nix.formatterPath": "nixfmt",
+  "nix.enableLanguageServer": true,
+  "nix.serverPath": "nixd",
+  "[toml]": {
+    "editor.defaultFormatter": "tamasfe.even-better-toml"
+  },
+
+  // Keep caches and generated state out of the explorer and the watcher.
+  "search.exclude": {
+    "**/.clice": true,
+    "**/.direnv": true
+  },
+  "files.watcherExclude": {
+    "**/.clice/**": true,
+    "**/.direnv/**": true
+  },
+  "files.associations": {
+    "*.mts": "typescript"
+  }
+}

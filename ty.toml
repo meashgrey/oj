@@ -1,0 +1,12 @@
+# ty settings. Solutions are written for the judge and several predate the
+# checker, so these rules report instead of failing the run; ruff and the
+# editor still show them.
+[rules]
+possibly-unresolved-reference = "warn"
+not-subscriptable = "warn"
+invalid-assignment = "warn"
+invalid-explicit-return = "warn"
+invalid-implicit-return = "warn"
+
+[environment]
+python-version = "3.14"

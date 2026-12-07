@@ -1,0 +1,20 @@
+{
+  "recommendations": [
+    // C++: one language server, not clangd and not cpptools.
+    "clice-io.clice",
+    "vadimcn.vscode-lldb",
+    // Python: ruff formats and lints, ty type checks. Both are Rust-fast and
+    // each is its own language server; no ms-python extension in the way.
+    "charliermarsh.ruff",
+    "astral-sh.ty",
+    // TypeScript: the native compiler for diagnostics, bun to run a file.
+    "TypeScriptTeam.native-preview",
+    "oven.bun-vscode",
+    "biomejs.biome",
+    // Nix and the development environment itself.
+    "jnoortheen.nix-ide",
+    "mkhl.direnv",
+    "tamasfe.even-better-toml",
+    "EditorConfig.EditorConfig"
+  ]
+}

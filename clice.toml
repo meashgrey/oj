@@ -1,0 +1,5 @@
+# clice configuration. There is no build system here: every C++ file is a
+# standalone program, so one rule gives them all the same command.
+[[rules]]
+patterns = [ "**/*.{c,cc,cpp,cxx,h,hpp,hxx}" ]
+default_command = "clang++ -std=c++23 -O2 -Wall -Wextra"

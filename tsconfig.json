@@ -1,0 +1,15 @@
+{
+  // One file is one program: there is no project to emit, only diagnostics.
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": ["esnext", "dom"],
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true
+  },
+  "include": ["**/*.ts", "**/*.mts", "types/**/*.d.ts"],
+  "exclude": ["node_modules"]
+}
